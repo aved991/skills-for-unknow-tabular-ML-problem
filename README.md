@@ -2,18 +2,18 @@
 
 It contains:<br>
 
-## |Topic	|                              Priority|<br>
+## |Topic	|                              Priority|
 |---|----|
-|Pandas data manipulation|	            High<br>|
-|Exploratory Data Analysis|             	High<br>|
-|Missing-value treatment|              	High<br>|
-|Feature engineering|	                    High<br>|
-|Logistic/Linear Regression|	            High<br>|
-|Decision Trees and Random Forest|	    High<br>|
-|XGBoost / LightGBM|                   High<br>|
-|Cross-validation|	                    High<br>|
-|Macro-F1 and other evaluation metrics|	High<br>|
-|Avoiding data leakage|	                High<br>|
+|Pandas data manipulation|	            High|
+|Exploratory Data Analysis|             	High|
+|Missing-value treatment|              	High|
+|Feature engineering|	                    High|
+|Logistic/Linear Regression|	            High|
+|Decision Trees and Random Forest|	    High|
+|XGBoost / LightGBM|                   High|
+|Cross-validation|	                    High|
+|Macro-F1 and other evaluation metrics|	High|
+|Avoiding data leakage|	                High|
 
 Since the dataset and evaluation metric are not yet available, we shouldn't prematurely assume which model will perform best.
 
