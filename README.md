@@ -2,9 +2,8 @@
 
 To make an individual capable of building, debugging, and explaining an ML solution independently.<br>
 
-It contains:
+## It contains:
 
-## Topic Priority
 
 | Topic | Priority |
 |---|---|
